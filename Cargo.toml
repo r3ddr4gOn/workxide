@@ -8,9 +8,9 @@ keywords = ["cli", "filesystem", "shell", "tool", "utility"]
 license = "MIT"
 name = "zoxide"
 readme = "README.md"
-repository = "https://github.com/ajeetdsouza/zoxide"
+repository = "https://github.com/r3ddr4gOn/workxide"
 rust-version = "1.85.0"
-version = "0.9.8"
+version = "0.9.8-workxide-devel"
 
 [badges]
 maintenance = { status = "actively-developed" }
