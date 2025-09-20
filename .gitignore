@@ -12,3 +12,10 @@ target_nix/
 
 ### Python ###
 .mypy_cache/
+
+# Devenv
+.devenv*
+devenv.local.nix
+
+# direnv
+.direnv
