@@ -16,6 +16,15 @@ const completion: Fig.Spec = {
           },
         },
         {
+          name: ["--relative-to"],
+          description: "Save the paths as relative paths. These are only ever shown in the results when using the --relative-to query option.",
+          isRepeatable: false,
+          args: {
+            name: "relative-to",
+            isOptional: true,
+          },
+        },
+        {
           name: ["--tag"],
           description: "A tag to associate with the entry. Tags can be used to filter query results.",
           isRepeatable: true,
@@ -231,6 +240,15 @@ const completion: Fig.Spec = {
             name: "base_dir",
             isOptional: true,
             template: "folders",
+          },
+        },
+        {
+          name: ["--relative-to"],
+          description: "Show only relative path entries and expand them using the given path as parent.",
+          isRepeatable: false,
+          args: {
+            name: "relative-to",
+            isOptional: true,
           },
         },
         {
