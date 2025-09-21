@@ -16,6 +16,15 @@ const completion: Fig.Spec = {
           },
         },
         {
+          name: ["--tag"],
+          description: "A tag to associate with the entry. Tags can be used to filter query results.",
+          isRepeatable: true,
+          args: {
+            name: "tag",
+            isOptional: true,
+          },
+        },
+        {
           name: ["-h", "--help"],
           description: "Print help",
         },
@@ -222,6 +231,15 @@ const completion: Fig.Spec = {
             name: "base_dir",
             isOptional: true,
             template: "folders",
+          },
+        },
+        {
+          name: ["--tag"],
+          description: "Filter entries by tag.",
+          isRepeatable: true,
+          args: {
+            name: "tag",
+            isOptional: true,
           },
         },
         {
